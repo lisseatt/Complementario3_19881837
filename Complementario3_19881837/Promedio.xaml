@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Complementario3_19881837.Promedio"
+             Title="Promedio">
+    <VerticalStackLayout>
+        <Label 
+            Text="Promedio Estudiante"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Entry x:Name="Entry1" Placeholder="Nota Uno" />
+        <Entry x:Name="Entry2" Placeholder="Nota Dos" />
+        <Entry x:Name="Entry3" Placeholder="Nota Tres" />
+        <Entry x:Name="Entry4" Placeholder="Nota Cuatro" />
+        <Entry x:Name="Entry5" Placeholder="Nota Cinco" />
+        <Entry x:Name="Entryp" Placeholder="Promedio" />
+        <Button  Text="Calcular Promedio" Clicked="Button_Clicked"/>
+    </VerticalStackLayout>
+</ContentPage>
